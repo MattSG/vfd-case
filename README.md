@@ -62,6 +62,7 @@ The full illustrated walk-through is in **[ASSEMBLY.md](ASSEMBLY.md)**. In short
 | `print/` | The print files: case, button cap and optional spacer |
 | `preview/` | Lighter STL meshes for GitHub's 3D viewer. These are not for printing |
 | `export/vfd-case-assembly.step` / `.glb` | The full assembly, for other CAD tools or 3D viewers |
+| `export/acrylic-front.dxf` | The 1.8 mm acrylic front panel, 1:1 in mm, for laser cutting: 93.8 × 28.8 outline, R2.12 corners, 4 × Ø3 holes |
 | `guide/` | Renders and assembly-step images |
 | `guide/pcb-drawing.pdf` | Dimensioned drawing of the PCB on its own, 2 sheets (also as `pcb-drawing-front.png` / `-back.png`) |
 | `pcb.sc` | The PCB on its own, flat, with that drawing |
