@@ -505,7 +505,7 @@
         "Bolt 1"
       ],
       "axis": "Y",
-      "diameter": 2.9,
+      "diameter": 3.0,
       "operation": "join",
       "height": 16
     },
@@ -520,7 +520,7 @@
       ],
       "name": "Insert 1",
       "axis": "Y",
-      "diameter": 4.0,
+      "diameter": 3.9,
       "operation": "new",
       "body_name": "Insert 1",
       "height": 5.7
@@ -591,7 +591,7 @@
         "Bolt 2"
       ],
       "axis": "Y",
-      "diameter": 2.9,
+      "diameter": 3.0,
       "operation": "join",
       "height": 16
     },
@@ -606,7 +606,7 @@
       ],
       "name": "Insert 2",
       "axis": "Y",
-      "diameter": 4.0,
+      "diameter": 3.9,
       "operation": "new",
       "body_name": "Insert 2",
       "height": 5.7
@@ -677,7 +677,7 @@
         "Bolt 3"
       ],
       "axis": "Y",
-      "diameter": 2.9,
+      "diameter": 3.0,
       "operation": "join",
       "height": 16
     },
@@ -692,7 +692,7 @@
       ],
       "name": "Insert 3",
       "axis": "Y",
-      "diameter": 4.0,
+      "diameter": 3.9,
       "operation": "new",
       "body_name": "Insert 3",
       "height": 5.7
@@ -763,7 +763,7 @@
         "Bolt 4"
       ],
       "axis": "Y",
-      "diameter": 2.9,
+      "diameter": 3.0,
       "operation": "join",
       "height": 16
     },
@@ -778,7 +778,7 @@
       ],
       "name": "Insert 4",
       "axis": "Y",
-      "diameter": 4.0,
+      "diameter": 3.9,
       "operation": "new",
       "body_name": "Insert 4",
       "height": 5.7
@@ -927,6 +927,761 @@
       "name": "Groove tool"
     },
     "command": "solid.box"
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "Insert 1 band 1",
+      "operation": "join",
+      "targets": [
+        "Insert 1"
+      ],
+      "base": [
+        3.1,
+        1.6,
+        2.76
+      ],
+      "axis": "Y",
+      "diameter": 4.6,
+      "height": 2.0
+    }
+  },
+  {
+    "command": "solid.thread",
+    "params": {
+      "name": "Insert 1 knurl 1",
+      "designation": "C4.6x0.7x90",
+      "form": "custom",
+      "starts": 8,
+      "modeled": true,
+      "hand": "right",
+      "faces": [
+        {
+          "body": "Insert 1",
+          "point": [
+            3.1,
+            2.6,
+            5.06
+          ]
+        }
+      ],
+      "from": [
+        3.1,
+        1.6,
+        5.06
+      ]
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "Insert 1 band 2",
+      "operation": "join",
+      "targets": [
+        "Insert 1"
+      ],
+      "base": [
+        3.1,
+        4.4,
+        2.76
+      ],
+      "axis": "Y",
+      "diameter": 4.6,
+      "height": 2.0
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "Insert 1 bore M3",
+      "operation": "cut",
+      "targets": [
+        "Insert 1"
+      ],
+      "base": [
+        3.1,
+        1.6,
+        2.76
+      ],
+      "axis": "Y",
+      "diameter": 3.0,
+      "height": 5.7
+    }
+  },
+  {
+    "command": "solid.thread",
+    "params": {
+      "name": "Insert 1 thread",
+      "designation": "M3",
+      "modeled": true,
+      "faces": [
+        {
+          "body": "Insert 1",
+          "point": [
+            3.1,
+            4.5,
+            4.26
+          ]
+        }
+      ],
+      "from": [
+        3.1,
+        1.6,
+        4.26
+      ]
+    }
+  },
+  {
+    "command": "solid.thread",
+    "params": {
+      "name": "Insert 1 knurl 2",
+      "designation": "C4.6x0.7x90",
+      "form": "custom",
+      "starts": 8,
+      "modeled": true,
+      "hand": "left",
+      "extent": "length",
+      "length": "2.0",
+      "faces": [
+        {
+          "body": "Insert 1",
+          "point": [
+            3.1,
+            5.4,
+            5.06
+          ]
+        }
+      ],
+      "from": [
+        3.1,
+        4.4,
+        5.06
+      ]
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "Insert 2 band 1",
+      "operation": "join",
+      "targets": [
+        "Insert 2"
+      ],
+      "base": [
+        90.7,
+        1.6,
+        2.76
+      ],
+      "axis": "Y",
+      "diameter": 4.6,
+      "height": 2.0
+    }
+  },
+  {
+    "command": "solid.thread",
+    "params": {
+      "name": "Insert 2 knurl 1",
+      "designation": "C4.6x0.7x90",
+      "form": "custom",
+      "starts": 8,
+      "modeled": true,
+      "hand": "right",
+      "faces": [
+        {
+          "body": "Insert 2",
+          "point": [
+            90.7,
+            2.6,
+            5.06
+          ]
+        }
+      ],
+      "from": [
+        90.7,
+        1.6,
+        5.06
+      ]
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "Insert 2 band 2",
+      "operation": "join",
+      "targets": [
+        "Insert 2"
+      ],
+      "base": [
+        90.7,
+        4.4,
+        2.76
+      ],
+      "axis": "Y",
+      "diameter": 4.6,
+      "height": 2.0
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "Insert 2 bore M3",
+      "operation": "cut",
+      "targets": [
+        "Insert 2"
+      ],
+      "base": [
+        90.7,
+        1.6,
+        2.76
+      ],
+      "axis": "Y",
+      "diameter": 3.0,
+      "height": 5.7
+    }
+  },
+  {
+    "command": "solid.thread",
+    "params": {
+      "name": "Insert 2 thread",
+      "designation": "M3",
+      "modeled": true,
+      "faces": [
+        {
+          "body": "Insert 2",
+          "point": [
+            90.7,
+            4.5,
+            4.26
+          ]
+        }
+      ],
+      "from": [
+        90.7,
+        1.6,
+        4.26
+      ]
+    }
+  },
+  {
+    "command": "solid.thread",
+    "params": {
+      "name": "Insert 2 knurl 2",
+      "designation": "C4.6x0.7x90",
+      "form": "custom",
+      "starts": 8,
+      "modeled": true,
+      "hand": "left",
+      "extent": "length",
+      "length": "2.0",
+      "faces": [
+        {
+          "body": "Insert 2",
+          "point": [
+            90.7,
+            5.4,
+            5.06
+          ]
+        }
+      ],
+      "from": [
+        90.7,
+        4.4,
+        5.06
+      ]
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "Insert 3 band 1",
+      "operation": "join",
+      "targets": [
+        "Insert 3"
+      ],
+      "base": [
+        3.1,
+        1.6,
+        25.9
+      ],
+      "axis": "Y",
+      "diameter": 4.6,
+      "height": 2.0
+    }
+  },
+  {
+    "command": "solid.thread",
+    "params": {
+      "name": "Insert 3 knurl 1",
+      "designation": "C4.6x0.7x90",
+      "form": "custom",
+      "starts": 8,
+      "modeled": true,
+      "hand": "right",
+      "faces": [
+        {
+          "body": "Insert 3",
+          "point": [
+            3.1,
+            2.6,
+            28.2
+          ]
+        }
+      ],
+      "from": [
+        3.1,
+        1.6,
+        28.2
+      ]
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "Insert 3 band 2",
+      "operation": "join",
+      "targets": [
+        "Insert 3"
+      ],
+      "base": [
+        3.1,
+        4.4,
+        25.9
+      ],
+      "axis": "Y",
+      "diameter": 4.6,
+      "height": 2.0
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "Insert 3 bore M3",
+      "operation": "cut",
+      "targets": [
+        "Insert 3"
+      ],
+      "base": [
+        3.1,
+        1.6,
+        25.9
+      ],
+      "axis": "Y",
+      "diameter": 3.0,
+      "height": 5.7
+    }
+  },
+  {
+    "command": "solid.thread",
+    "params": {
+      "name": "Insert 3 thread",
+      "designation": "M3",
+      "modeled": true,
+      "faces": [
+        {
+          "body": "Insert 3",
+          "point": [
+            3.1,
+            4.5,
+            27.4
+          ]
+        }
+      ],
+      "from": [
+        3.1,
+        1.6,
+        27.4
+      ]
+    }
+  },
+  {
+    "command": "solid.thread",
+    "params": {
+      "name": "Insert 3 knurl 2",
+      "designation": "C4.6x0.7x90",
+      "form": "custom",
+      "starts": 8,
+      "modeled": true,
+      "hand": "left",
+      "extent": "length",
+      "length": "2.0",
+      "faces": [
+        {
+          "body": "Insert 3",
+          "point": [
+            3.1,
+            5.4,
+            28.2
+          ]
+        }
+      ],
+      "from": [
+        3.1,
+        4.4,
+        28.2
+      ]
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "Insert 4 band 1",
+      "operation": "join",
+      "targets": [
+        "Insert 4"
+      ],
+      "base": [
+        90.7,
+        1.6,
+        25.9
+      ],
+      "axis": "Y",
+      "diameter": 4.6,
+      "height": 2.0
+    }
+  },
+  {
+    "command": "solid.thread",
+    "params": {
+      "name": "Insert 4 knurl 1",
+      "designation": "C4.6x0.7x90",
+      "form": "custom",
+      "starts": 8,
+      "modeled": true,
+      "hand": "right",
+      "faces": [
+        {
+          "body": "Insert 4",
+          "point": [
+            90.7,
+            2.6,
+            28.2
+          ]
+        }
+      ],
+      "from": [
+        90.7,
+        1.6,
+        28.2
+      ]
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "Insert 4 band 2",
+      "operation": "join",
+      "targets": [
+        "Insert 4"
+      ],
+      "base": [
+        90.7,
+        4.4,
+        25.9
+      ],
+      "axis": "Y",
+      "diameter": 4.6,
+      "height": 2.0
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "Insert 4 bore M3",
+      "operation": "cut",
+      "targets": [
+        "Insert 4"
+      ],
+      "base": [
+        90.7,
+        1.6,
+        25.9
+      ],
+      "axis": "Y",
+      "diameter": 3.0,
+      "height": 5.7
+    }
+  },
+  {
+    "command": "solid.thread",
+    "params": {
+      "name": "Insert 4 thread",
+      "designation": "M3",
+      "modeled": true,
+      "faces": [
+        {
+          "body": "Insert 4",
+          "point": [
+            90.7,
+            4.5,
+            27.4
+          ]
+        }
+      ],
+      "from": [
+        90.7,
+        1.6,
+        27.4
+      ]
+    }
+  },
+  {
+    "command": "solid.thread",
+    "params": {
+      "name": "Insert 4 knurl 2",
+      "designation": "C4.6x0.7x90",
+      "form": "custom",
+      "starts": 8,
+      "modeled": true,
+      "hand": "left",
+      "extent": "length",
+      "length": "2.0",
+      "faces": [
+        {
+          "body": "Insert 4",
+          "point": [
+            90.7,
+            5.4,
+            28.2
+          ]
+        }
+      ],
+      "from": [
+        90.7,
+        4.4,
+        28.2
+      ]
+    }
+  },
+  {
+    "command": "solid.thread",
+    "params": {
+      "name": "Bolt 1 thread",
+      "designation": "M3",
+      "modeled": true,
+      "tip": "start",
+      "faces": [
+        {
+          "body": "Bolt 1",
+          "point": [
+            3.1,
+            0.0,
+            4.26
+          ]
+        }
+      ],
+      "from": [
+        3.1,
+        6.2,
+        4.26
+      ]
+    }
+  },
+  {
+    "command": "solid.thread",
+    "params": {
+      "name": "Bolt 2 thread",
+      "designation": "M3",
+      "modeled": true,
+      "tip": "start",
+      "faces": [
+        {
+          "body": "Bolt 2",
+          "point": [
+            90.7,
+            0.0,
+            4.26
+          ]
+        }
+      ],
+      "from": [
+        90.7,
+        6.2,
+        4.26
+      ]
+    }
+  },
+  {
+    "command": "solid.thread",
+    "params": {
+      "name": "Bolt 3 thread",
+      "designation": "M3",
+      "modeled": true,
+      "tip": "start",
+      "faces": [
+        {
+          "body": "Bolt 3",
+          "point": [
+            3.1,
+            0.0,
+            27.4
+          ]
+        }
+      ],
+      "from": [
+        3.1,
+        6.2,
+        27.4
+      ]
+    }
+  },
+  {
+    "command": "solid.thread",
+    "params": {
+      "name": "Bolt 4 thread",
+      "designation": "M3",
+      "modeled": true,
+      "tip": "start",
+      "faces": [
+        {
+          "body": "Bolt 4",
+          "point": [
+            90.7,
+            0.0,
+            27.4
+          ]
+        }
+      ],
+      "from": [
+        90.7,
+        6.2,
+        27.4
+      ]
+    }
+  },
+  {
+    "command": "sketch.create",
+    "params": {
+      "plane": "XZ",
+      "offset": "-11.45",
+      "name": "Bolt sockets"
+    }
+  },
+  {
+    "command": "sketch.polygon.circumscribed",
+    "params": {
+      "center": [
+        3.1,
+        -2.76
+      ],
+      "diameter": 2.0,
+      "sides": 6,
+      "connect": false
+    }
+  },
+  {
+    "command": "sketch.polygon.circumscribed",
+    "params": {
+      "center": [
+        90.7,
+        -2.76
+      ],
+      "diameter": 2.0,
+      "sides": 6,
+      "connect": false
+    }
+  },
+  {
+    "command": "sketch.polygon.circumscribed",
+    "params": {
+      "center": [
+        3.1,
+        -25.9
+      ],
+      "diameter": 2.0,
+      "sides": 6,
+      "connect": false
+    }
+  },
+  {
+    "command": "sketch.polygon.circumscribed",
+    "params": {
+      "center": [
+        90.7,
+        -25.9
+      ],
+      "diameter": 2.0,
+      "sides": 6,
+      "connect": false
+    }
+  },
+  {
+    "command": "sketch.finish",
+    "params": {}
+  },
+  {
+    "command": "solid.extrude",
+    "params": {
+      "name": "Bolt sockets",
+      "sketch": "Bolt sockets",
+      "operation": "cut",
+      "targets": [
+        "Bolt 1",
+        "Bolt 2",
+        "Bolt 3",
+        "Bolt 4"
+      ],
+      "distance": "1.3"
+    }
+  },
+  {
+    "command": "solid.fillet",
+    "params": {
+      "name": "Bolt 1 dome",
+      "body": "Bolt 1",
+      "radius": "1.2",
+      "edges": [
+        [
+          5.95,
+          -11.45,
+          2.76
+        ]
+      ]
+    }
+  },
+  {
+    "command": "solid.fillet",
+    "params": {
+      "name": "Bolt 2 dome",
+      "body": "Bolt 2",
+      "radius": "1.2",
+      "edges": [
+        [
+          93.55,
+          -11.45,
+          2.76
+        ]
+      ]
+    }
+  },
+  {
+    "command": "solid.fillet",
+    "params": {
+      "name": "Bolt 3 dome",
+      "body": "Bolt 3",
+      "radius": "1.2",
+      "edges": [
+        [
+          5.95,
+          -11.45,
+          25.9
+        ]
+      ]
+    }
+  },
+  {
+    "command": "solid.fillet",
+    "params": {
+      "name": "Bolt 4 dome",
+      "body": "Bolt 4",
+      "radius": "1.2",
+      "edges": [
+        [
+          93.55,
+          -11.45,
+          25.9
+        ]
+      ]
+    }
   },
   {
     "command": "solid.move",
